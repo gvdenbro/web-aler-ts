@@ -17,6 +17,13 @@ snapshot:
   - paragraph: Piepers, Ini's  JNM Brussel
   - img "Type kampactivity"
   - paragraph: Activiteit
+  - time: 27.12 - 27.12.2026
+  - heading "Schaatsen!" [level=2]:
+    - link "Schaatsen!":
+      - /url: https://jnm.be/nl/activiteiten/schaatsen-10
+  - paragraph: Piepers, Ini's  JNM Brussel
+  - img "Type kampactivity"
+  - paragraph: Activiteit
   - time: 24.01 - 24.01.2027
   - heading "Dikke vogel" [level=2]:
     - link "Dikke vogel":
