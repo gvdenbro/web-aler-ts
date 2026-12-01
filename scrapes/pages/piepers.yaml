@@ -29,3 +29,10 @@ snapshot:
     - link "HET IS LENTE!!!!!!!":
       - /url: https://jnm.be/nl/activiteiten/het-is-lente-1
   - paragraph: Piepers  JNM Brussel
+  - img "Type kampweekend"
+  - paragraph: Weekendje
+  - time: 24.09 - 26.09.2027
+  - heading "Trollenfeest 2027" [level=2]:
+    - link "Trollenfeest 2027":
+      - /url: https://jnm.be/nl/activiteiten/trollenfeest-2027
+  - paragraph: Piepers, Ini's  JNM Nationaal
