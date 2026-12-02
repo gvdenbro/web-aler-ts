@@ -32,12 +32,13 @@ snapshot:
     - text: ", EPSO is planning to open for application the following competitions:"
   - list:
     - listitem:
-      - strong: "January*: Lawyers 1 – 4 fields (AD 7)**"
+      - strong: "February*: Assistants in the field of parliamentary work (AST)**"
     - listitem:
-      - strong: "February*: Lawyers 2 – 4 fields (AD)"
+      - strong: "March*: Lawyers 1 – 4 fields (AD7)"
       - text: "**"
     - listitem:
-      - strong: "March*: Assistants in the field of parliamentary work (AST)**"
+      - strong: "March*: Lawyers 2 – 4 fields (AD7)"
+      - text: "**"
     - listitem:
       - strong: "April*: Security, Defence & International Affairs (AD)**"
     - listitem:
