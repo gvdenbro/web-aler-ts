@@ -3,25 +3,6 @@ url: "https://www.maximvengerov.com/events"
 snapshot:
   - text: Upcoming
   - article:
-    - text: Dec 3
-    - heading "Johannesburg Concert" [level=1]:
-      - link "Johannesburg Concert":
-        - /url: /events/xsnh3c7a52l586b-lfe78-mjmy2
-    - list:
-      - listitem:
-        - time: 7:30 PM
-        - text: –
-        - time: 9:30 PM
-      - listitem:
-        - text: Linder Auditorium, Wits University
-        - link "(map)":
-          - /url: http://maps.google.com?q=27 Saint Andrews Road Johannesburg, Gauteng, 2193 South Africa
-    - paragraph: Program
-    - paragraph: Brahms Violin Concerto
-    - paragraph: Performers Josef Young, conductor Maxim Vengerov, violin Mzansi National Philharmonic Orchestra
-    - link "View Event →":
-      - /url: /events/xsnh3c7a52l586b-lfe78-mjmy2
-  - article:
     - text: Dec 4
     - heading "Johannesburg Masterclass" [level=1]:
       - link "Johannesburg Masterclass":
@@ -323,6 +304,25 @@ snapshot:
       - /url: /events/xsnh3c7a52l586b-lfe78-mjmy2-ahsm9-3tgky-apd8n-xxcx2-5fkjy-yn7xx-bs5ad
   - text: Past
   - separator
+  - article:
+    - text: Dec 3
+    - heading "Johannesburg Concert" [level=1]:
+      - link "Johannesburg Concert":
+        - /url: /events/xsnh3c7a52l586b-lfe78-mjmy2
+    - list:
+      - listitem:
+        - time: 7:30 PM
+        - text: –
+        - time: 9:30 PM
+      - listitem:
+        - text: Linder Auditorium, Wits University
+        - link "(map)":
+          - /url: http://maps.google.com?q=27 Saint Andrews Road Johannesburg, Gauteng, 2193 South Africa
+    - paragraph: Program
+    - paragraph: Brahms Violin Concerto
+    - paragraph: Performers Josef Young, conductor Maxim Vengerov, violin Mzansi National Philharmonic Orchestra
+    - link "View Event →":
+      - /url: /events/xsnh3c7a52l586b-lfe78-mjmy2
   - article:
     - text: Nov 18
     - heading "Paris Concert" [level=1]:
@@ -866,22 +866,3 @@ snapshot:
     - paragraph: Performers Maxim Vengerov, violin Polina Osetinskaya, piano
     - link "View Event →":
       - /url: /events/the-annual-isaac-stern-memorial-concert-nz3yh-8xdcz-bkba8-bg8xf-68g9s-b65na-kebn4
-  - article:
-    - text: May 18
-    - heading "Recital Teatro Colon" [level=1]:
-      - link "Recital Teatro Colon":
-        - /url: /events/the-annual-isaac-stern-memorial-concert-nz3yh-8xdcz-bkba8-bg8xf-68g9s-b65na-kebn4-mza47
-    - list:
-      - listitem:
-        - time: 8:00 PM
-        - text: –
-        - time: 10:00 PM
-      - listitem:
-        - text: Teatro Colon
-        - link "(map)":
-          - /url: http://maps.google.com?q=628 Cerrito Buenos Aires, Cdad. Autónoma de Buenos Aires, C1010 Argentina
-    - paragraph: Program
-    - paragraph: "Franz Schubert : Violin Sonata in G Minor, D. 408 Dmitri Shostakovich : Violin Sonata, Op. 134 Johannes Brahms : Violin Sonata No. 3 in D Minor, Op. 108"
-    - paragraph: Performers Maxim Vengerov, violin Polina Osetinskaya, piano
-    - link "View Event →":
-      - /url: /events/the-annual-isaac-stern-memorial-concert-nz3yh-8xdcz-bkba8-bg8xf-68g9s-b65na-kebn4-mza47
