@@ -3,25 +3,6 @@ url: "https://www.maximvengerov.com/events"
 snapshot:
   - text: Upcoming
   - article:
-    - text: Dec 6
-    - heading "Cape Town Concert" [level=1]:
-      - link "Cape Town Concert":
-        - /url: /events/xsnh3c7a52l586b-lfe78-mjmy2-xsan5
-    - list:
-      - listitem:
-        - time: 6:00 PM
-        - text: –
-        - time: 8:00 PM
-      - listitem:
-        - text: Cape Town, City Hall
-        - link "(map)":
-          - /url: http://maps.google.com?q=Darling Street Cape Town, Western Cape, 8001 South Africa
-    - paragraph: Program
-    - paragraph: Brahms Violin Concerto
-    - paragraph: Performers Josef Young, conductor Maxim Vengerov, violin Mzansi National Philharmonic Orchestra
-    - link "View Event →":
-      - /url: /events/xsnh3c7a52l586b-lfe78-mjmy2-xsan5
-  - article:
     - text: Dec 8
     - heading "Port Elizabeth Concert" [level=1]:
       - link "Port Elizabeth Concert":
@@ -287,6 +268,25 @@ snapshot:
       - /url: /events/xsnh3c7a52l586b-lfe78-mjmy2-ahsm9-3tgky-apd8n-xxcx2-5fkjy-yn7xx-bs5ad
   - text: Past
   - separator
+  - article:
+    - text: Dec 6
+    - heading "Cape Town Concert" [level=1]:
+      - link "Cape Town Concert":
+        - /url: /events/xsnh3c7a52l586b-lfe78-mjmy2-xsan5
+    - list:
+      - listitem:
+        - time: 6:00 PM
+        - text: –
+        - time: 8:00 PM
+      - listitem:
+        - text: Cape Town, City Hall
+        - link "(map)":
+          - /url: http://maps.google.com?q=Darling Street Cape Town, Western Cape, 8001 South Africa
+    - paragraph: Program
+    - paragraph: Brahms Violin Concerto
+    - paragraph: Performers Josef Young, conductor Maxim Vengerov, violin Mzansi National Philharmonic Orchestra
+    - link "View Event →":
+      - /url: /events/xsnh3c7a52l586b-lfe78-mjmy2-xsan5
   - article:
     - text: Dec 4
     - heading "Johannesburg Masterclass" [level=1]:
@@ -828,22 +828,3 @@ snapshot:
     - paragraph: Performers Petr Voronsky, conductor Maxim Vengerov, violin Sungmin Cho, violin North Czech Philharmonic
     - link "View Event →":
       - /url: /events/the-annual-isaac-stern-memorial-concert-nz3yh-8xdcz-bkba8-bg8xf-68g9s-b65na-kebn4-k5gn2
-  - article:
-    - text: Jun 20
-    - heading "Martha Argerich Festival Hamburg" [level=1]:
-      - link "Martha Argerich Festival Hamburg":
-        - /url: /events/the-annual-isaac-stern-memorial-concert-nz3yh-8xdcz-bkba8-bg8xf-68g9s-b65na-kebn4-9zf2d
-    - list:
-      - listitem:
-        - time: 6:30 PM
-        - text: –
-        - time: 8:30 PM
-      - listitem:
-        - text: Laeiszhalle Hamburg
-        - link "(map)":
-          - /url: http://maps.google.com?q=Johannes-Brahms-Platz Hamburg, HH, 20355 Germany
-    - paragraph: Program
-    - paragraph: Beethoven Violin Sonatas No. 1 & 2
-    - paragraph: Performers Maxim Vengerov, violin Martha Argerich, piano
-    - link "View Event →":
-      - /url: /events/the-annual-isaac-stern-memorial-concert-nz3yh-8xdcz-bkba8-bg8xf-68g9s-b65na-kebn4-9zf2d
