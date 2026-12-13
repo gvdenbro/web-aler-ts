@@ -3,13 +3,6 @@ url: "https://jnm.be/nl/activiteiten?group=Piepers&department=jnm-brussel"
 snapshot:
   - img "Type kampactivity"
   - paragraph: Activiteit
-  - time: 13.12 - 13.12.2026
-  - heading "Winterknutsels" [level=2]:
-    - link "Winterknutsels":
-      - /url: https://jnm.be/nl/activiteiten/winterknutsels
-  - paragraph: Piepers, Ini's  JNM Brussel
-  - img "Type kampactivity"
-  - paragraph: Activiteit
   - time: 27.12 - 27.12.2026
   - heading "Schaatsen!" [level=2]:
     - link "Schaatsen!":
