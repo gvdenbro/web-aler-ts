@@ -17,6 +17,13 @@ snapshot:
   - paragraph: Piepers  JNM Brussel
   - img "Type kampactivity"
   - paragraph: Activiteit
+  - time: 21.02 - 21.02.2027
+  - heading "Paddenoverzet met JNM Brussel" [level=2]:
+    - link "Paddenoverzet met JNM Brussel":
+      - /url: https://jnm.be/nl/activiteiten/paddenoverzet-met-jnm-brussel
+  - paragraph: Pini's  JNM Pajottenland
+  - img "Type kampactivity"
+  - paragraph: Activiteit
   - time: 21.03 - 21.03.2027
   - heading "HET IS LENTE!!!!!!!" [level=2]:
     - link "HET IS LENTE!!!!!!!":
