@@ -1,0 +1,39 @@
+title: "ESS2627_ReadySetSing"
+url: "https://tickets.vgc.be/activity/subscribe/ESS2627_ReadySetSing"
+snapshot:
+  - heading "Ready, Set, Sing!" [level=3]
+  - figure
+  - iframe
+  - text: " GC Essegem Leopold I-straat 329, 1090 Jette  Namiddag  ESS2627_ReadySetSing Gaat door op:  08/01/2027, 15/01/2027, 23/01/2027, 29/01/2027  Van 17:30 tot 18:30 Gratis Zing jij graag? Dan is dit iets voor jou! In drie leuke en interactieve zangworkshops leer je een aantal toffe liedjes, van bekende meezingers tot nieuwe ontdekkingen. Samen oefenen we om die als één groot koor te zingen. Plezier maken, muziek beleven en samen zingen staan centraal!"
+  - list:
+    - listitem: Op vrijdag 08/01/2027 van 17:30 tot 18:30 - repetitie
+    - listitem: Op vrijdag 15/01/2027 van 17:30 tot 18:30 - repetitie
+    - listitem: Op zaterdag 23/01/2027 van 13:30 tot 14:30 - repetitie
+    - listitem: Op vrijdag 29/01/2027 van 18:30 tot 19:00 - optreden op het nieuwjaarsfeest van Essgem!
+  - paragraph:
+    - text: Iedereen kan deelnemen en je hoeft niet elke sessie meedoen! Wel graag inschrijven.
+    - emphasis:
+      - strong:
+        - emphasis:
+          - text: "Info:"
+          - link "essegem@vgc.be":
+            - /url: mailto:essegem@vgc.be
+          - text: "- 02 427 80 39"
+  - heading "Inschrijvingsdata" [level=6]
+  - list:
+    - listitem:  15/12/2026 09:00 tot 23/01/2027 13:30 (Iedereen)
+  - paragraph: "Gelieve uw login gegevens in te vullen:"
+  - paragraph:
+    - text: Gebruikersnaam / E-mailadres *
+    - textbox "Gebruikersnaam / E-mailadres *"
+  - paragraph
+  - paragraph:
+    - text: Wachtwoord *
+    - textbox "Wachtwoord *"
+  - paragraph
+  - paragraph:
+    - button "Aanmelden"
+  - paragraph: Ben je nog niet geregistreerd, klik dan op de knop registreer.
+  - paragraph:
+    - link "Registreer hier":
+      - /url: /registration
