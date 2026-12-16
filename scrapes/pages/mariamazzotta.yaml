@@ -3,12 +3,32 @@ url: "https://www.mariamazzotta.com/tour-2/"
 snapshot:
   - article:
     - paragraph:
+      - strong: "19.12"
+      - text: Raül Refree & Maria Mazzotta
+      - strong: Valencia [Spagna]
+    - paragraph:
+      - strong: "27.12"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Caprarica di Lecce (Le, IT)
+      - emphasis: Festival Il Cammino Celeste
+    - paragraph:
+      - strong: "29.12"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Lecce (IT)
+      - text: Castello Carlo V
+    - paragraph:
+      - strong: "31.12"
+      - text: Maria Mazzotta w/Bandadriatica
+      - strong: Otranto (Le, IT)
+      - emphasis: Alba dei popoli
+    - paragraph: – – –
+    - paragraph:
+      - strong: PAST EVENTS 2026
+    - paragraph:
       - strong: "06.01"
       - text: Maria Mazzotta (trio)
       - strong: Napoli (IT)
       - text: Auditorium Novecento
-      - link "Tickets":
-        - /url: https://www.etes.it/sale/event/94355/maria%20mazzotta%20in%20concerto?idProdotto=94355
     - paragraph:
       - strong: "08.01"
       - text: Maria Mazzotta (trio)
@@ -20,8 +40,6 @@ snapshot:
       - strong: New York (US)
       - text: Drom,
       - emphasis: Secret Planet
-      - link "Tickets":
-        - /url: https://dice.fm/partner/tickets/event/92g6x9-barbes-electric-cowbell-present-secret-planet-10th-jan-drom-new-york-tickets?dice_id=7578870&dice_channel=web&dice_tags=organic&dice_campaign=Boggy+Depot+Inc+dba+DROM&dice_feature=mio_marketing&_branch_match_id=1492054449236630102&utm_source=web&utm_campaign=Boggy+Depot+Inc+dba+DROM&utm_medium=mio_marketing&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c9JNU8yT0pLTTZOSrSvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQBsziYrOwAAAA%3D%3D
     - paragraph:
       - strong: "11.01"
       - text: Maria Mazzotta (trio)
@@ -35,29 +53,21 @@ snapshot:
       - text: Maria Mazzotta (trio)
       - strong: State College (US)
       - text: Manny’s
-      - link "Tickets":
-        - /url: https://dice.fm/event/av75r7-maria-mazzotta-w-tara-toms-13th-jan-mannys-state-college-tickets
     - paragraph:
       - strong: "15.01"
       - text: Maria Mazzotta (trio)
       - strong: Toronto (Canada)
       - text: Drom Taberna
-      - link "Tickets":
-        - /url: https://www.dromtaberna.com/events-9O8Cm/yjsjhpe2zk5zpbc-x5n27-we68m
     - paragraph:
       - strong: "18.01"
       - text: Maria Mazzotta (trio)
       - strong: Minneapolis (US)
       - text: The Cedar
-      - link "Tickets":
-        - /url: https://www.thecedar.org/events/maria-mazzotta
     - paragraph:
       - strong: "01.02"
       - text: Raül Refree & Maria Mazzotta
       - strong: Paris (France)
       - text: Théâtre de la Ville
-      - link "Tickets":
-        - /url: https://www.theatredelaville-paris.com/en/spectacles/saison-25-26/musiques/raul-refree-maria-mazzotta#calendar
     - paragraph:
       - strong: "20.02"
       - text: Maria Mazzotta (trio)
@@ -68,6 +78,16 @@ snapshot:
       - text: Maria Mazzotta (trio)
       - strong: Lecce (IT)
       - text: Mediterrania
+    - paragraph:
+      - strong: "10.04"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Roma (IT)
+      - emphasis: Musica fuori binario
+    - paragraph:
+      - strong: "11.04"
+      - text: Maria Mazzotta (trio)
+      - strong: Merano (Bz, IT)
+      - emphasis: Musical dialogues
     - paragraph:
       - strong: "24.04"
       - text: Maria Mazzotta (trio)
@@ -89,12 +109,20 @@ snapshot:
       - strong: Tréguier (France)
       - text: L’Arche-Le Sillon
     - paragraph:
+      - strong: "06.05"
+      - text: Maria Mazzotta w/Bandadriatica
+      - strong: Lecce (IT)
+      - text: Teatro Apollo
+    - paragraph:
+      - strong: "30.05"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Sault-Brenaz (France)
+      - emphasis: Festival En Grangeons La Musique
+    - paragraph:
       - strong: "02.06"
       - text: Maria Mazzotta (Amoreamaro)
       - strong: La Louvière (Belgium)
       - text: Théâtre de La Louvièr
-      - link "Tickets":
-        - /url: https://shop.utick.net/?module=ACTIVITYSERIEDETAILS&pos=CESTCENTRAL&s=80ACF321-CC90-8EDB-16AA-5A4188A8D528
     - paragraph:
       - strong: "03.06"
       - text: Maria Mazzotta (Amoreamaro)
@@ -103,7 +131,554 @@ snapshot:
       - strong: "04.06"
       - text: Maria Mazzotta (Amoreamaro)
       - strong: Balatonboglár (Hungary)
-    - paragraph
+    - paragraph:
+      - strong: "05.06"
+      - text: Raül Refree & Maria Mazzotta
+      - strong: Skopje (North Macedonia)
+      - emphasis: OFFest
+    - paragraph:
+      - strong: "20.06"
+      - text: Maria Mazzotta (trio)
+      - strong: San Vincenzo (Li, IT)
+      - emphasis: Ondasuonda Festival
+    - paragraph:
+      - strong: "26.06"
+      - text: Raül Refree & Maria Mazzotta
+      - strong: Ilhavo [Portugal]
+      - emphasis: Festim
+    - paragraph:
+      - strong: "27.06"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Alberobello (Ba, IT)
+      - emphasis: Ground Up Festival
+    - paragraph:
+      - strong: "04.07"
+      - text: Maria Mazzotta (Onde)
+      - strong: Dieulefit (France)
+    - paragraph:
+      - strong: "07.07"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Albagnano di Bèe (Vb, IT)
+      - emphasis: Musica e spiritualità
+    - paragraph:
+      - strong: "18.07"
+      - text: Maria Mazzotta (Onde)
+      - strong: Palma de Mallorca (Spain)
+      - emphasis: Cançons de la Mediterrània
+    - paragraph:
+      - strong: "25.07"
+      - text: Maria Mazzotta (Onde)
+      - strong: Zafferana Etnea (Ct, IT)
+      - emphasis: Alkantara Fest
+    - paragraph:
+      - strong: "27.07"
+      - text: Maria Mazzotta (Onde)
+      - strong: Scoglitti (Rg, IT)
+      - emphasis: MOLO
+    - paragraph:
+      - strong: "28.07"
+      - text: Maria Mazzotta (Onde)
+      - strong: Nepi (Vt, IT)
+    - paragraph:
+      - strong: "30.07"
+      - text: Maria Mazzotta (Onde)
+      - strong: Fivizzano (Ms, IT)
+    - paragraph:
+      - strong: "07.08"
+      - text: Maria Mazzotta w/Bandadriatica)
+      - strong: Galatone (Le, IT)
+      - emphasis: La Notte della Taranta
+    - paragraph:
+      - strong: "08.08"
+      - text: Maria Mazzotta (Onde)
+      - strong: Ciciliano (Rm, IT)
+      - emphasis: Folk Tales Festival
+    - paragraph:
+      - strong: "11.08"
+      - text: Maria Mazzotta w/Bandadriatica
+      - strong: Trepuzzi (Le, IT)
+      - emphasis: Bande a Sud
+    - paragraph:
+      - strong: "12.08"
+      - text: Maria Mazzotta (Onde)
+      - strong: Verzino (Kr, IT)
+      - emphasis: Amore & Rabbia, Festival di musica mediterranea
+    - paragraph:
+      - strong: "14.08"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Campobasso (IT)
+    - paragraph:
+      - strong: "17.08"
+      - text: Maria Mazzotta (Onde)
+      - strong: Vallerano (Vt, IT)
+    - paragraph:
+      - strong: "19.08"
+      - text: Maria Mazzotta (Onde)
+      - strong: Tutino (Le, IT)
+    - paragraph:
+      - strong: "22.08"
+      - text: Maria Mazzotta (guest)
+      - strong: Melpignano (Le, IT)
+      - emphasis: La Notte della Taranta
+    - paragraph:
+      - strong: "23.08"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: San Giorgio la Molara (Bn, IT)
+    - paragraph:
+      - strong: 24.08 Maria Mazzotta (Amoreamaro) Furore (Sa, IT)
+      - text: Fiordo di Furore
+    - paragraph:
+      - strong: "17.09"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Vienna (Austria)
+      - text: Sargfabrik
+    - paragraph:
+      - strong: "18.09"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Bratislava (Slovacchia)
+      - emphasis: Bratislava World Music Festival
+    - paragraph:
+      - strong: "20.09"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Bari (IT)
+      - text: Fiera del Levante,
+      - emphasis: CHE SERA!
+    - paragraph:
+      - strong: "24.09"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Napoli (IT)
+      - emphasis: Ethnos Festival
+    - paragraph:
+      - strong: "16.10"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Tricase (Le, IT)
+      - text: Aurora Art Space
+    - paragraph:
+      - strong: "25.10"
+      - text: Raül Refree & Maria Mazzotta
+      - strong: Lyon [France]
+      - text: Opera de Lyon
+    - paragraph:
+      - strong: "07.11"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Roma (IT)
+      - text: Museo degli strumenti musicali
+    - paragraph:
+      - strong: "08.11"
+      - text: Maria Mazzotta (Onde)
+      - strong: Maglie (Le, IT)
+      - text: Auditorium Cezzi
+    - paragraph:
+      - strong: "10.11"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: San Daniele del Friuli (Ud, IT)
+      - emphasis: FolkEst
+    - paragraph:
+      - strong: "14.11"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Loulè [Portogallo]
+      - emphasis: Misty Fest
+    - paragraph:
+      - strong: "26.11"
+      - text: Maria Mazzotta (Onde)
+      - strong: Lecce (IT)
+      - text: Officine Cantelmo
+    - paragraph:
+      - strong: "27.11"
+      - text: Maria Mazzotta (Onde)
+      - strong: Taranto (IT)
+      - text: Spazioporto –
+      - emphasis: Taranto Jazz Festival
+    - paragraph:
+      - strong: "29.11"
+      - text: Maria Mazzotta (Onde)
+      - strong: Torino (IT)
+      - text: Cap10100
+    - paragraph:
+      - strong: "01.12"
+      - text: Maria Mazzotta (Onde)
+      - strong: New York [NY, U.S.A.]
+      - text: Joe’s Pub
+    - paragraph:
+      - strong: "03.12"
+      - text: Maria Mazzotta (Onde)
+      - strong: Amherst [MA, U.S.A.]
+      - text: The Drake
+    - paragraph:
+      - strong: "04.12"
+      - text: Maria Mazzotta (Onde)
+      - strong: Keene [NH, U.S.A.]
+      - text: Showroom
+    - paragraph:
+      - strong: "05.12"
+      - text: Maria Mazzotta (Onde)
+      - strong: Saugerties [NY, U.S.A.]
+      - text: The Local
+    - paragraph:
+      - strong: "06.12"
+      - text: Maria Mazzotta (Onde)
+      - strong: Cambridge [MA, U.S.A.]
+      - text: The Platform
+    - paragraph: – – –
+    - paragraph:
+      - strong: PAST EVENTS 2025
+    - paragraph:
+      - strong: "14.02"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Ruvo di Puglia (Ba, IT)
+    - paragraph:
+      - strong: "01.03"
+      - text: Maria Mazzotta (trio)
+      - strong: Napoli (Italy)
+      - text: Sottencoppa
+    - paragraph:
+      - strong: "07.03"
+      - text: Maria Mazzotta (trio)
+      - strong: Montauban (France)
+      - text: Espace des Augustins
+      - strong: "[SOLD OUT]"
+    - paragraph:
+      - strong: "08.03"
+      - text: Maria Mazzotta (trio)
+      - strong: Martres-Tolosane (France)
+      - text: Angonia
+    - paragraph:
+      - strong: "14.03"
+      - text: Maria Mazzotta (trio)
+      - strong: Fontaine (France)
+      - text: La Source
+    - paragraph:
+      - strong: "15.03"
+      - text: Maria Mazzotta (trio)
+      - strong: Paris (France)
+      - text: Le Consulat
+    - paragraph:
+      - strong: "18.03"
+      - text: Maria Mazzotta (trio)
+      - strong: Malakoff (France)
+      - text: Malakoff Scène nationale
+      - strong: "[SOLD OUT]"
+    - paragraph:
+      - strong: "19.03"
+      - text: Maria Mazzotta (trio)
+      - strong: Rezé (France)
+      - text: La Soufflerie
+      - strong: "[SOLD OUT]"
+    - paragraph:
+      - strong: "20.03"
+      - text: Maria Mazzotta (trio)
+      - strong: Thourotte (France)
+      - text: Espace Culturel de Thourotte
+    - paragraph:
+      - strong: "21.03"
+      - text: Maria Mazzotta (trio)
+      - strong: Massy (France)
+      - text: Paul B
+    - paragraph:
+      - strong: "29.03"
+      - text: Maria Mazzotta (trio)
+      - strong: Galatone (Le, IT)
+      - text: Teatro Comunale
+    - paragraph:
+      - strong: "04.04"
+      - text: Maria Mazzotta (trio)
+      - strong: Barcelona (Spain)
+      - text: Tradicionarius
+    - paragraph:
+      - strong: "05.04"
+      - text: Maria Mazzotta (trio)
+      - strong: Madrid (Spain)
+      - text: Teatros del Canal
+    - paragraph:
+      - strong: "23.04"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Vilvoorde (Belgium)
+      - text: CC Het Bolwerk
+    - paragraph:
+      - strong: "09.05"
+      - text: Maria Mazzotta (trio)
+      - strong: Palermo (Italy)
+      - text: Cantieri Teatrali alla Zisa, Arci Tavola Tonda
+    - paragraph:
+      - strong: "28.06"
+      - text: Raül Refree & Maria Mazzotta
+      - strong: Banyoles (Spain)
+      - text: (a)phònica
+    - paragraph:
+      - strong: "06.07"
+      - text: Maria Mazzotta (trio)
+      - strong: Champs-sur-Tarentaine-Marchal (France)
+    - paragraph:
+      - strong: "08.07"
+      - text: Maria Mazzotta (trio)
+      - strong: Figeac (France)
+    - paragraph:
+      - strong: "09.07"
+      - text: Maria Mazzotta (trio)
+      - strong: Saint Macaire (France)
+    - paragraph:
+      - strong: "13.07"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Bari (IT)
+    - paragraph:
+      - strong: "16.07"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Silvi Marina (Te, IT)
+    - paragraph:
+      - strong: "18.07"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Ghiffa (Vb, IT)
+    - paragraph:
+      - strong: "23.07"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Sines (Portugal)
+      - emphasis: Festival Musicas do Mundo
+    - paragraph:
+      - strong: "24.07"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Ponte da Lima (Portugal)
+    - paragraph:
+      - strong: "26.07"
+      - text: Maria Mazzotta (guest Canzoniere Grecanico Salentino)
+      - strong: Melpignano (Le, IT)
+    - paragraph:
+      - strong: "27.07"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Bari (IT)
+    - paragraph:
+      - strong: "04.08"
+      - text: Maria Mazzotta (trio)
+      - strong: Zollino (Le, IT)
+    - paragraph:
+      - strong: "09.08"
+      - text: Maria Mazzotta & Antonio Fresa
+      - strong: Pescasseroli (Aq, IT)
+    - paragraph:
+      - strong: "15.08"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Ostuni (Br, IT)
+    - paragraph:
+      - strong: "16.08"
+      - text: Maria Mazzotta (trio)
+      - strong: Parabita (Le, IT)
+    - paragraph:
+      - strong: "29.08"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Corigliano d’Otranto (Le, IT)
+    - paragraph:
+      - strong: "31.08"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Grottaglie (Ta, IT)
+    - paragraph:
+      - strong: "06.09"
+      - text: Maria Mazzotta (trio)
+      - strong: Loano (Sv, IT)
+      - emphasis: Premio Loano
+    - paragraph:
+      - strong: "13.09"
+      - text: Maria Mazzotta (trio)
+      - strong: Comiso (Rg, IT)
+    - paragraph:
+      - strong: "26.09"
+      - text: Maria Mazzotta (trio)
+      - strong: Barcellona (Spain)
+    - paragraph:
+      - strong: "04.10"
+      - text: Maria Mazzotta (trio)
+      - strong: Avellino (IT)
+    - paragraph:
+      - strong: "09.10"
+      - text: Maria Mazzotta (guest Carolina Bubbico)
+      - strong: Lecce (IT)
+    - paragraph:
+      - strong: "12.10"
+      - text: Maria Mazzotta & Antonio Fresa
+      - strong: Lecce (IT)
+    - paragraph:
+      - strong: "16.11"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Latiano (Br, IT)
+    - paragraph: – – –
+    - paragraph:
+      - strong: PAST EVENTS 2024
+    - paragraph:
+      - strong: "08.02"
+      - text: Maria Mazzotta (trio)
+      - strong: Malmö (Sweden)
+      - text: Victoria Teatern
+    - paragraph:
+      - strong: "09.02"
+      - text: Maria Mazzotta (trio)
+      - strong: Copenaghen (Denmark)
+      - text: Alice cph
+    - paragraph:
+      - strong: "13.02"
+      - text: Maria Mazzotta (trio)
+      - strong: Odense (Denmark)
+      - text: Musikhuset Dexter
+    - paragraph:
+      - strong: "14.02"
+      - text: Maria Mazzotta (trio)
+      - strong: Neustadt am Rübenberge (Germany)
+      - text: Schloss Landestrost
+    - paragraph:
+      - strong: "17.02"
+      - text: Maria Mazzotta (trio)
+      - strong: Dachau (Germany)
+      - text: Friedenskirche
+    - paragraph:
+      - strong: "18.02"
+      - text: Maria Mazzotta (trio)
+      - strong: Bamberg (Germany)
+      - text: Jazzclub
+    - paragraph:
+      - strong: "19.02"
+      - text: Maria Mazzotta (trio)
+      - strong: Wien (Austria)
+      - text: Radio ORF Kulturhaus
+    - paragraph:
+      - strong: "28.02"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Innsbruck (Austria)
+      - text: Treibhaus
+    - paragraph:
+      - strong: "15.03"
+      - text: Maria Mazzotta (trio)
+      - strong: Guarda (Portugal)
+      - text: Teatro Municipal da Guarda
+    - paragraph:
+      - strong: "17.03"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Taranto (Italy)
+      - text: Auditorium Tarentum
+    - paragraph:
+      - strong: "22.03"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Schopfheim (Germany)
+      - text: St. Agathe Evangelische Kirche
+    - paragraph:
+      - strong: "30.03"
+      - text: Raül Refree & Maria Mazzotta
+      - strong: Cuenca (Spain)
+    - paragraph:
+      - strong: "06.04"
+      - text: Maria Mazzotta (trio)
+      - strong: Tallinn (Estonia)
+      - text: Tallinn Music Week
+      - link "Review":
+        - /url: https://italia.reteluna.it/it/maria-mazzotta-al-tallinn-music-week-estonia-Fpdj.html
+        - emphasis: Review
+    - paragraph:
+      - strong: "30.04"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Rome (Italy)
+      - text: Museo degli strumenti musicali
+    - paragraph:
+      - strong: "10.05"
+      - text: Maria Mazzotta & Raül Refree
+      - strong: Madrid (Spain)
+      - text: Auditorio,
+      - emphasis: Conde Duque
+    - paragraph:
+      - strong: "23.05"
+      - text: Maria Mazzotta (trio)
+      - strong: Milan (IT)
+      - text: Palestra Visconti, Arci Bellezza
+    - paragraph:
+      - strong: "24.05"
+      - text: Maria Mazzotta (trio)
+      - strong: Napoli (IT)
+      - text: Auditorium Novecento
+    - paragraph:
+      - strong: "25.05"
+      - text: Maria Mazzotta (trio)
+      - strong: Lecce (IT)
+      - text: Cantieri Teatrali Koreja
+    - paragraph:
+      - strong: "28.05"
+      - text: Maria Mazzotta (trio)
+      - strong: Rome (IT)
+    - paragraph:
+      - strong: "31.05"
+      - text: Maria Mazzotta (trio)
+      - strong: Seixal (Portugal)
+      - emphasis: Seixal World Music Festival
+      - strong
+    - paragraph:
+      - strong: "07.06"
+      - text: Maria Mazzotta (trio)
+      - strong: Valencia (Spain)
+    - paragraph:
+      - strong: "19.06"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Santiago de Compostela (Spain)
+    - paragraph:
+      - strong: "05.07"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Aìnsa (Spain)
+      - emphasis: Festival Castillo de Aìnsa
+      - strong
+    - paragraph:
+      - strong: "06.07"
+      - text: Maria Mazzotta (trio)
+      - strong: Genova (IT)
+      - emphasis:
+        - text: Lilith Festival
+        - link "Review":
+          - /url: https://www.musictraks.com/maria-mazzotta-lilith-festival-2024-il-report/
+    - paragraph:
+      - strong: "09.07"
+      - text: Maria Mazzotta (trio)
+      - strong: Mesagne (IT)
+      - emphasis: Manovella in Fest
+    - paragraph:
+      - strong: "19.07"
+      - text: Maria Mazzotta & Raül Refree
+      - strong: Minorca (Spain)
+    - paragraph:
+      - strong: "19.10"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: Ulldemolins (Spain)
+      - emphasis: Festival Terrer Priorat
+    - paragraph:
+      - strong: "20.10"
+      - text: Maria Mazzotta (Amoreamaro)
+      - strong: La Selva del Camp (Spain)
+      - text: Anima’t Aca
+    - paragraph:
+      - strong: "01.11"
+      - text: Maria Mazzotta (trio)
+      - strong: Villingen (Germany)
+      - text: Folk Club
+    - paragraph:
+      - strong: "03.11"
+      - text: Maria Mazzotta (trio)
+      - strong: Fürth (Germany)
+      - text: Stadttheater Fürth
+    - paragraph:
+      - strong: "05.11"
+      - text: Maria Mazzotta (trio)
+      - strong: Freiburg (Germany)
+      - text: Jazzhaus
+    - paragraph:
+      - strong: "11.11"
+      - text: Maria Mazzotta (trio)
+      - strong: Pazin (Croatia)
+      - text: Spomen Dom
+    - paragraph:
+      - strong: "13.11"
+      - text: Maria Mazzotta (trio)
+      - strong: Zagreb (Croatia)
+      - text: Koncertna dvorana Vatroslava Lisinskog
+    - paragraph:
+      - strong: "15.11"
+      - text: Maria Mazzotta (trio)
+      - strong: Ljubljana (Slovenia)
+      - text: Pinelina dnevna soba
+    - paragraph:
+      - strong: "22.12"
+      - text: Maria Mazzotta
+      - strong: Budrio (Bo, IT)
     - paragraph: – – –
     - paragraph:
       - strong: PAST EVENTS 2023
@@ -324,362 +899,3 @@ snapshot:
       - text: Maria Mazzotta (guest Miguel Angel Berna)
       - strong: Saragozza (Spain)
     - paragraph: – – –
-    - paragraph:
-      - strong: PAST EVENTS 2024
-    - paragraph:
-      - strong: "08.02"
-      - text: Maria Mazzotta (trio)
-      - strong: Malmö (Sweden)
-      - text: Victoria Teatern
-    - paragraph:
-      - strong: "09.02"
-      - text: Maria Mazzotta (trio)
-      - strong: Copenaghen (Denmark)
-      - text: Alice cph
-    - paragraph:
-      - strong: "13.02"
-      - text: Maria Mazzotta (trio)
-      - strong: Odense (Denmark)
-      - text: Musikhuset Dexter
-    - paragraph:
-      - strong: "14.02"
-      - text: Maria Mazzotta (trio)
-      - strong: Neustadt am Rübenberge (Germany)
-      - text: Schloss Landestrost
-    - paragraph:
-      - strong: "17.02"
-      - text: Maria Mazzotta (trio)
-      - strong: Dachau (Germany)
-      - text: Friedenskirche
-    - paragraph:
-      - strong: "18.02"
-      - text: Maria Mazzotta (trio)
-      - strong: Bamberg (Germany)
-      - text: Jazzclub
-    - paragraph:
-      - strong: "19.02"
-      - text: Maria Mazzotta (trio)
-      - strong: Wien (Austria)
-      - text: Radio ORF Kulturhaus
-    - paragraph:
-      - strong: "28.02"
-      - text: Maria Mazzotta (Amoreamaro)
-      - strong: Innsbruck (Austria)
-      - text: Treibhaus
-    - paragraph:
-      - strong: "15.03"
-      - text: Maria Mazzotta (trio)
-      - strong: Guarda (Portugal)
-      - text: Teatro Municipal da Guarda
-    - paragraph:
-      - strong: "17.03"
-      - text: Maria Mazzotta (Amoreamaro)
-      - strong: Taranto (Italy)
-      - text: Auditorium Tarentum
-    - paragraph:
-      - strong: "22.03"
-      - text: Maria Mazzotta (Amoreamaro)
-      - strong: Schopfheim (Germany)
-      - text: St. Agathe Evangelische Kirche
-    - paragraph:
-      - strong: "30.03"
-      - text: Raül Refree & Maria Mazzotta
-      - strong: Cuenca (Spain)
-    - paragraph:
-      - strong: "06.04"
-      - text: Maria Mazzotta (trio)
-      - strong: Tallinn (Estonia)
-      - text: Tallinn Music Week
-      - link "Review":
-        - /url: https://italia.reteluna.it/it/maria-mazzotta-al-tallinn-music-week-estonia-Fpdj.html
-        - emphasis: Review
-    - paragraph:
-      - strong: "30.04"
-      - text: Maria Mazzotta (Amoreamaro)
-      - strong: Rome (Italy)
-      - text: Museo degli strumenti musicali
-    - paragraph:
-      - strong: "10.05"
-      - text: Maria Mazzotta & Raül Refree
-      - strong: Madrid (Spain)
-      - text: Auditorio,
-      - emphasis: Conde Duque
-    - paragraph:
-      - strong: "23.05"
-      - text: Maria Mazzotta (trio)
-      - strong: Milan (IT)
-      - text: Palestra Visconti, Arci Bellezza
-    - paragraph:
-      - strong: "24.05"
-      - text: Maria Mazzotta (trio)
-      - strong: Napoli (IT)
-      - text: Auditorium Novecento
-    - paragraph:
-      - strong: "25.05"
-      - text: Maria Mazzotta (trio)
-      - strong: Lecce (IT)
-      - text: Cantieri Teatrali Koreja
-    - paragraph:
-      - strong: "28.05"
-      - text: Maria Mazzotta (trio)
-      - strong: Rome (IT)
-    - paragraph:
-      - strong: "31.05"
-      - text: Maria Mazzotta (trio)
-      - strong: Seixal (Portugal)
-      - emphasis: Seixal World Music Festival
-      - strong
-    - paragraph:
-      - strong: "07.06"
-      - text: Maria Mazzotta (trio)
-      - strong: Valencia (Spain)
-    - paragraph:
-      - strong: "19.06"
-      - text: Maria Mazzotta (Amoreamaro)
-      - strong: Santiago de Compostela (Spain)
-    - paragraph:
-      - strong: "05.07"
-      - text: Maria Mazzotta (Amoreamaro)
-      - strong: Aìnsa (Spain)
-      - emphasis: Festival Castillo de Aìnsa
-      - strong
-    - paragraph:
-      - strong: "06.07"
-      - text: Maria Mazzotta (trio)
-      - strong: Genova (IT)
-      - emphasis:
-        - text: Lilith Festival
-        - link "Review":
-          - /url: https://www.musictraks.com/maria-mazzotta-lilith-festival-2024-il-report/
-    - paragraph:
-      - strong: "09.07"
-      - text: Maria Mazzotta (trio)
-      - strong: Mesagne (IT)
-      - emphasis: Manovella in Fest
-    - paragraph:
-      - strong: "19.07"
-      - text: Maria Mazzotta & Raül Refree
-      - strong: Minorca (Spain)
-    - paragraph:
-      - strong: "19.10"
-      - text: Maria Mazzotta (Amoreamaro)
-      - strong: Ulldemolins (Spain)
-      - emphasis: Festival Terrer Priorat
-    - paragraph:
-      - strong: "20.10"
-      - text: Maria Mazzotta (Amoreamaro)
-      - strong: La Selva del Camp (Spain)
-      - text: Anima’t Aca
-    - paragraph:
-      - strong: "01.11"
-      - text: Maria Mazzotta (trio)
-      - strong: Villingen (Germany)
-      - text: Folk Club
-    - paragraph:
-      - strong: "03.11"
-      - text: Maria Mazzotta (trio)
-      - strong: Fürth (Germany)
-      - text: Stadttheater Fürth
-    - paragraph:
-      - strong: "05.11"
-      - text: Maria Mazzotta (trio)
-      - strong: Freiburg (Germany)
-      - text: Jazzhaus
-    - paragraph:
-      - strong: "11.11"
-      - text: Maria Mazzotta (trio)
-      - strong: Pazin (Croatia)
-      - text: Spomen Dom
-    - paragraph:
-      - strong: "13.11"
-      - text: Maria Mazzotta (trio)
-      - strong: Zagreb (Croatia)
-      - text: Koncertna dvorana Vatroslava Lisinskog
-    - paragraph:
-      - strong: "15.11"
-      - text: Maria Mazzotta (trio)
-      - strong: Ljubljana (Slovenia)
-      - text: Pinelina dnevna soba
-    - paragraph:
-      - strong: "22.12"
-      - text: Maria Mazzotta
-      - strong: Budrio (Bo, IT)
-    - paragraph: – – –
-    - paragraph:
-      - strong: PAST EVENTS 2025
-    - paragraph:
-      - strong: "14.02"
-      - text: Maria Mazzotta (Amoreamaro)
-      - strong: Ruvo di Puglia (Ba, IT)
-    - paragraph:
-      - strong: "01.03"
-      - text: Maria Mazzotta (trio)
-      - strong: Napoli (Italy)
-      - text: Sottencoppa
-    - paragraph:
-      - strong: "07.03"
-      - text: Maria Mazzotta (trio)
-      - strong: Montauban (France)
-      - text: Espace des Augustins
-      - strong: "[SOLD OUT]"
-    - paragraph:
-      - strong: "08.03"
-      - text: Maria Mazzotta (trio)
-      - strong: Martres-Tolosane (France)
-      - text: Angonia
-    - paragraph:
-      - strong: "14.03"
-      - text: Maria Mazzotta (trio)
-      - strong: Fontaine (France)
-      - text: La Source
-    - paragraph:
-      - strong: "15.03"
-      - text: Maria Mazzotta (trio)
-      - strong: Paris (France)
-      - text: Le Consulat
-    - paragraph:
-      - strong: "18.03"
-      - text: Maria Mazzotta (trio)
-      - strong: Malakoff (France)
-      - text: Malakoff Scène nationale
-      - strong: "[SOLD OUT]"
-    - paragraph:
-      - strong: "19.03"
-      - text: Maria Mazzotta (trio)
-      - strong: Rezé (France)
-      - text: La Soufflerie
-      - strong: "[SOLD OUT]"
-    - paragraph:
-      - strong: "20.03"
-      - text: Maria Mazzotta (trio)
-      - strong: Thourotte (France)
-      - text: Espace Culturel de Thourotte
-    - paragraph:
-      - strong: "21.03"
-      - text: Maria Mazzotta (trio)
-      - strong: Massy (France)
-      - text: Paul B
-    - paragraph:
-      - strong: "29.03"
-      - text: Maria Mazzotta (trio)
-      - strong: Galatone (Le, IT)
-      - text: Teatro Comunale
-    - paragraph:
-      - strong: "04.04"
-      - text: Maria Mazzotta (trio)
-      - strong: Barcelona (Spain)
-      - text: Tradicionarius
-    - paragraph:
-      - strong: "05.04"
-      - text: Maria Mazzotta (trio)
-      - strong: Madrid (Spain)
-      - text: Teatros del Canal
-    - paragraph:
-      - strong: "23.04"
-      - text: Maria Mazzotta (Amoreamaro)
-      - strong: Vilvoorde (Belgium)
-      - text: CC Het Bolwerk
-    - paragraph:
-      - strong: "09.05"
-      - text: Maria Mazzotta (trio)
-      - strong: Palermo (Italy)
-      - text: Cantieri Teatrali alla Zisa, Arci Tavola Tonda
-    - paragraph:
-      - strong: "28.06"
-      - text: Raül Refree & Maria Mazzotta
-      - strong: Banyoles (Spain)
-      - text: (a)phònica
-    - paragraph:
-      - strong: "06.07"
-      - text: Maria Mazzotta (trio)
-      - strong: Champs-sur-Tarentaine-Marchal (France)
-    - paragraph:
-      - strong: "08.07"
-      - text: Maria Mazzotta (trio)
-      - strong: Figeac (France)
-    - paragraph:
-      - strong: "09.07"
-      - text: Maria Mazzotta (trio)
-      - strong: Saint Macaire (France)
-    - paragraph:
-      - strong: "13.07"
-      - text: Maria Mazzotta (Amoreamaro)
-      - strong: Bari (IT)
-    - paragraph:
-      - strong: "16.07"
-      - text: Maria Mazzotta (Amoreamaro)
-      - strong: Silvi Marina (Te, IT)
-    - paragraph:
-      - strong: "18.07"
-      - text: Maria Mazzotta (Amoreamaro)
-      - strong: Ghiffa (Vb, IT)
-    - paragraph:
-      - strong: "23.07"
-      - text: Maria Mazzotta (Amoreamaro)
-      - strong: Sines (Portugal)
-      - emphasis: Festival Musicas do Mundo
-    - paragraph:
-      - strong: "24.07"
-      - text: Maria Mazzotta (Amoreamaro)
-      - strong: Ponte da Lima (Portugal)
-    - paragraph:
-      - strong: "26.07"
-      - text: Maria Mazzotta (guest Canzoniere Grecanico Salentino)
-      - strong: Melpignano (Le, IT)
-    - paragraph:
-      - strong: "27.07"
-      - text: Maria Mazzotta (Amoreamaro)
-      - strong: Bari (IT)
-    - paragraph:
-      - strong: "04.08"
-      - text: Maria Mazzotta (trio)
-      - strong: Zollino (Le, IT)
-    - paragraph:
-      - strong: "09.08"
-      - text: Maria Mazzotta & Antonio Fresa
-      - strong: Pescasseroli (Aq, IT)
-    - paragraph:
-      - strong: "15.08"
-      - text: Maria Mazzotta (Amoreamaro)
-      - strong: Ostuni (Br, IT)
-    - paragraph:
-      - strong: "16.08"
-      - text: Maria Mazzotta (trio)
-      - strong: Parabita (Le, IT)
-    - paragraph:
-      - strong: "29.08"
-      - text: Maria Mazzotta (Amoreamaro)
-      - strong: Corigliano d’Otranto (Le, IT)
-    - paragraph:
-      - strong: "31.08"
-      - text: Maria Mazzotta (Amoreamaro)
-      - strong: Grottaglie (Ta, IT)
-    - paragraph:
-      - strong: "06.09"
-      - text: Maria Mazzotta (trio)
-      - strong: Loano (Sv, IT)
-      - emphasis: Premio Loano
-    - paragraph:
-      - strong: "13.09"
-      - text: Maria Mazzotta (trio)
-      - strong: Comiso (Rg, IT)
-    - paragraph:
-      - strong: "26.09"
-      - text: Maria Mazzotta (trio)
-      - strong: Barcellona (Spain)
-    - paragraph:
-      - strong: "04.10"
-      - text: Maria Mazzotta (trio)
-      - strong: Avellino (IT)
-    - paragraph:
-      - strong: "09.10"
-      - text: Maria Mazzotta (guest Carolina Bubbico)
-      - strong: Lecce (IT)
-    - paragraph:
-      - strong: "12.10"
-      - text: Maria Mazzotta & Antonio Fresa
-      - strong: Lecce (IT)
-    - paragraph:
-      - strong: "16.11"
-      - text: Maria Mazzotta (Amoreamaro)
-      - strong: Latiano (Br, IT)
