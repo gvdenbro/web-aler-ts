@@ -36,6 +36,13 @@ snapshot:
     - link "Boerenkamp 2027 (piepers)":
       - /url: https://jnm.be/nl/activiteiten/boerenkamp-2027-piepers
   - paragraph: Piepers  JNM Brussel
+  - img "Type kampactivity"
+  - paragraph: Activiteit
+  - time: 24.09 - 25.09.2027
+  - heading "Startdag 2027!" [level=2]:
+    - link "Startdag 2027!":
+      - /url: https://jnm.be/nl/activiteiten/startdag-2027
+  - paragraph: Piepers, Ini's, Gewone leden  JNM Nationaal
   - img "Type kampweekend"
   - paragraph: Weekendje
   - time: 24.09 - 26.09.2027
