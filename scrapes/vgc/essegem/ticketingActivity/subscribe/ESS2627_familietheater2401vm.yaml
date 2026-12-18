@@ -14,7 +14,7 @@ snapshot:
       - link "essegem@vgc.be":
         - /url: mailto:essegem@vgc.be
       - text: "- 02 427 80 39"
-  - heading [level=6]
+  - heading "Er zijn nog een beperkt aantal plaatsen beschikbaar." [level=6]
   - heading "Prijslijst" [level=4]
   - list:
     - listitem:
