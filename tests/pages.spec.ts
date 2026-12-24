@@ -27,4 +27,4 @@ testPage(artifacts, "piepers", "https://jnm.be/nl/activiteiten?group=Piepers&dep
 // testPage(artifacts, "bronks-atelier", "https://www.bronks.be/nl/ateliers/jaarwerking", "main")
 // testPage(artifacts, "nostalgie-halloween", "https://www.nostalgie.be/parcourshalloween", "main")
 testPage(artifacts, "mat", "https://kurma-yoga.com/nl/product/core-black-yogamat/?attribute_pa_size=200-cm-x-80-cm-6-5-mm-ca-4-kg-nl","form.cart .woocommerce-variation-price");
-testPage(artifacts, "ragwear-parka", "https://www.zalando.be/ragwear-mr-smithem-youmodo-wintermantel-dark-olive-r5922t05e-n12.html", page => page.getByTestId('pdp-price-container'));
+testPage(artifacts, "ragwear-parka", "https://www.zalando.be/ragwear-mr-smithem-youmodo-wintermantel-dark-olive-r5922t05e-n12.html?size=M", page => [page.getByTestId('pdp-price-container'), page.getByTestId('banner-cta-block')]);

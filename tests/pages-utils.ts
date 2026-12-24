@@ -5,7 +5,7 @@ export function testPage(
     artifacts: ScrapeArtifacts,
     title: string,
     url: string,
-    locator: string | ((page: Page) => Locator),
+    locator: string | ((page: Page) => Locator | Locator[]),
     options?: { cookie?: { name: string; value: string; url?: string; } }
 ): void {
 
@@ -18,17 +18,26 @@ export function testPage(
 
         await page.goto(url);
 
-        const container = typeof locator === 'string' ? page.locator(locator) : locator(page);
+        const containers = typeof locator === 'string'
+            ? [page.locator(locator)]
+            : (() => {
+                const resolved = locator(page);
+                return Array.isArray(resolved) ? resolved : [resolved];
+            })();
 
-        expect(container).toBeAttached();
-        await container.scrollIntoViewIfNeeded();
-        expect(container).toBeVisible();
+        const snapshots: string[] = [];
+        for (const container of containers) {
+            expect(container).toBeAttached();
+            await container.scrollIntoViewIfNeeded();
+            expect(container).toBeVisible();
+            snapshots.push(await container.ariaSnapshot());
+        }
 
         await artifacts.record({
             name: testInfo.title,
             title,
             url: page.url(),
-            snapshot: await container.ariaSnapshot(),
+            snapshot: snapshots.join('\n'),
         });
     });
 }
