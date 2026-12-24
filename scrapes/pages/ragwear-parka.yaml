@@ -2,14 +2,7 @@ title: "ragwear-parka"
 url: "https://www.zalando.be/ragwear-mr-smithem-youmodo-wintermantel-dark-olive-r5922t05e-n12.html?size=M"
 snapshot:
   - paragraph: € 179,99 inclusief btw
-  - button "S"
-  - button "M" [pressed]
-  - button "L"
-  - button "XL"
-  - button "XXL"
-  - button "3XL"
-  - button "4XL"
-  - text: Nog 1 artikel beschikbaar
-  - button "Maten als lijst weergeven"
+  - text: Maat
+  - button "M(Nog 1 artikel beschikbaar)"
   - button "Bestel nu!"
   - button "Voeg toe aan je favorieten"
