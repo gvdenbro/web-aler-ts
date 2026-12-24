@@ -3,3 +3,5 @@ node_modules/
 /playwright-report/
 /playwright/.cache/
 .idea/
+.playwright-cli/
+.pi/skills/
