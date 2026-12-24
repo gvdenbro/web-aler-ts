@@ -6,7 +6,11 @@ export function testPage(
     title: string,
     url: string,
     locator: string | ((page: Page) => Locator | Locator[]),
-    options?: { cookie?: { name: string; value: string; url?: string; } }
+    options?: {
+        cookie?: { name: string; value: string; url?: string; };
+        /** Runs after page load, before the snapshotted containers are located. */
+        prepare?: (page: Page) => Promise<void>;
+    }
 ): void {
 
     test(title, async ({ page, context }, testInfo) => {
@@ -17,6 +21,10 @@ export function testPage(
         }
 
         await page.goto(url);
+
+        if (options && options.prepare) {
+            await options.prepare(page);
+        }
 
         const containers = typeof locator === 'string'
             ? [page.locator(locator)]

@@ -28,3 +28,20 @@ testPage(artifacts, "piepers", "https://jnm.be/nl/activiteiten?group=Piepers&dep
 // testPage(artifacts, "nostalgie-halloween", "https://www.nostalgie.be/parcourshalloween", "main")
 testPage(artifacts, "mat", "https://kurma-yoga.com/nl/product/core-black-yogamat/?attribute_pa_size=200-cm-x-80-cm-6-5-mm-ca-4-kg-nl","form.cart .woocommerce-variation-price");
 testPage(artifacts, "ragwear-parka", "https://www.zalando.be/ragwear-mr-smithem-youmodo-wintermantel-dark-olive-r5922t05e-n12.html?size=M", page => [page.getByTestId('pdp-price-container'), page.getByTestId('banner-cta-block')]);
+testPage(artifacts, "ragwear-winterjas", "https://www.aboutyou.be/p/ragwear/winterjas-27145240", page => [
+    page.locator('[data-view-state="data-final-view"] [data-testid="finalPrice"]').first(),
+    page.locator('[data-view-state="data-final-view"] [data-testid="originalPrice"]').first(),
+    page.getByTestId('sizeFlyout'),
+    page.getByTestId('hint'),
+    page.getByTestId('addToBasketButton'),
+    page.getByTestId('uspDeliveryTime'),
+    page.getByTestId('badge-LOW_STOCK'),
+], {
+    prepare: async page => {
+        await page.getByTestId('sizeFlyoutOpener').click();
+        await page.getByTestId('sizeFlyoutBody').waitFor();
+        await page.getByRole('option', { name: 'M', exact: true }).click();
+        await page.getByTestId('sizeFlyoutOpener').click();
+        await page.getByTestId('sizeFlyoutBody').waitFor();
+    },
+});
