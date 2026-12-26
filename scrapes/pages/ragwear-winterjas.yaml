@@ -1,17 +1,9 @@
 title: "ragwear-winterjas"
-url: "https://www.aboutyou.be/p/ragwear/winterjas-27145240"
+url: "https://www.aboutyou.be/p/ragwear/winterjas-27145240?vid=81845470"
 snapshot:
   - text: €161,99 incl. btw
   - text: "Oorspronkelijk: €179,99"
-  - button "M" [expanded]
-  - listbox "Maat selecteren":
-    - option "S"
-    - option "M" [selected]
-    - option "L"
-    - option "XL"
-    - option "XXL"
-    - option "XXXL"
-    - option "4XL"
+  - button "M"
   - text: Maar 1 beschikbaar!
   - button "In winkelmandje"
   - text: 3 - 4 werkdagen Snelle levering De definitieve verwachte levertijden worden weergegeven in je winkelmandje.
